@@ -19,7 +19,7 @@ Explores the fundamental properties of time series data and core autoregressive 
 * **Models Implemented:** AR (Autoregressive), MA (Moving Average), ARMA, and ARIMA.
 
 ### 2. SARIMAX Airline Forecasting
-An end-to-end case study utilizing the classic International Airline Passengers dataset. 
+An end-to-end case study utilizing the classic International Airline Passengers dataset .
 * **Implementation:** Decomposes the time series to handle complex seasonal trends.
 * **Model:** Implements a Seasonal Auto-Regressive Integrated Moving Average with eXogenous factors `SARIMAX(2, 1, 2)x(1, 1, [1], 12)`.
 
